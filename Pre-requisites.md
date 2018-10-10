@@ -6,3 +6,8 @@
 
 ## Whitelist
 Please note that you must notify PCS of the URL of your 3rd party website from which the RG API requests will be coming. The website will then be added to our whitelist. Without this all API requests will fail.
+
+## Files
+To run the API you will need to get a copy of the pcs-components.js and have JQuery available on your website via the usual $ variable. The current version of API is tested with JQuery version 2.2.3, and it will most likely work with other versions which implement Promises. We provide a copy of this library with our code for your convenience.
+
+Please also include the pcs-components.css file into your website which contains basic styling for the charts, images and components layout.
