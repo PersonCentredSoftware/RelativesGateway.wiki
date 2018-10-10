@@ -1,4 +1,4 @@
-## Pre-requisites
+### Following must be present before you can begin the implementation
 
 * A website which will host the components.
 * CP must have the Relatives Gateway feature purchased and enabled. PCS will issue the CP with these items: a **short provider name** (e.g. xyz) which can be used to access the PCS-hosted RG website, for example https://www.relativesgateway.co.uk/xyz, and a **provider ID** which is required for RG API authentication
