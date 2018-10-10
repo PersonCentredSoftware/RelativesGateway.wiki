@@ -21,4 +21,9 @@ RG is a set of UI features which allows a Relative of a particular Service User 
 
 It comes in 2 flavours:
 
-1. A fully implemented website, branded to the Care Provider (CP). CP is in control of which 
+1. A fully implemented website, branded to the Care Provider (CP). CP is in control of which components are displayed. This website is maintained by Person Centred Software.
+2. As a Javascript based API. CP's development team is responsible for integrating it, and for keeping the component implementation up-to-speed with API changes. The API is provided as a Javascript library, and each component is loaded via authenticated ajax request.
+
+## Pre-requisites
+
+* A website which will host the components.
