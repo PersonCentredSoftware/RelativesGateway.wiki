@@ -1,3 +1,5 @@
+[http://www.relativesgateway.co.uk/pcs/Home/FAQ](http://www.relativesgateway.co.uk/pcs/Home/FAQ)
+
 HTTPS is not mandatory, but is strongly recommended.
 
 If you are getting error messages when trying to log in, please read the error descriptions carefully as they provide the steps for resolution.
